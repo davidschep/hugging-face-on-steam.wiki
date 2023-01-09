@@ -17,7 +17,11 @@ make requirements  # install everything in the requirements.py file
 ```
 pip install flake8 isort mypy
 
-flake8 .
-isort .
-mypy file.py
+flake8 .      check for style guide
+isort .       check imports
+mypy file.py  check data types (Typing)
 ```
+
+### DVC
+TODO: implement DVC for project, https://skaftenicki.github.io/dtu_mlops/s2_organisation_and_version_control/dvc.html
+
