@@ -12,3 +12,12 @@ make data  # runs the make_dataset.py file, try it!
 make clean  # clean __pycache__ files
 make requirements  # install everything in the requirements.py file
 ```
+
+### Code Checking
+```
+pip install flake8 isort mypy
+
+flake8 .
+isort .
+mypy file.py
+```
